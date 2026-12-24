@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#260d19">
+  <meta name="description" content="A little digital love letter, made just for you.">
+  <title>Our Little Forever ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-glow"></div>
+    <div class="lock-card">
+      <div class="lock-symbol">♡</div>
+      <p class="eyebrow">A little place made for you</p>
+      <h1>Our Little<br><em>Forever</em></h1>
+      <p class="lock-copy">Some memories are too precious to leave unwrapped.</p>
+      <label for="password">enter the password</label>
+      <div class="password-row">
+        <input id="password" type="password" inputmode="numeric" autocomplete="off" placeholder="••••••" maxlength="6" aria-label="Enter the password">
+        <button id="unlock-btn" aria-label="Unlock website">♡</button>
+      </div>
+      <p id="password-error" class="error" aria-live="polite"></p>
+      <p class="lock-foot">A secret between two hearts <span>✦</span></p>
+    </div>
+    <div class="lock-bottom">MADE WITH LOVE · JUST FOR YOU</div>
+  </div>
+
+  <main id="site" class="site hidden">
+    <header class="topbar">
+      <a class="brand" href="#home">our little <span>♡</span> story</a>
+      <nav>
+        <a href="#memories">Memories</a><a href="#notes">Love notes</a><a href="#letter">The letter</a>
+      </nav>
+      <button class="music-toggle" id="music-toggle" title="Play or pause our song">♫ <span>Our song</span></button>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">TO MY FAVORITE PERSON</p>
+        <div class="tiny-heart reveal">♥</div>
+        <h1 class="reveal">Happy New Year,<br><em>my love.</em></h1>
+        <p class="hero-sub reveal">Another year, another chapter, and still my favorite story is us.</p>
+        <a class="gold-button reveal" href="#memories">Open our memories <span>↘</span></a>
+        <p class="hero-sign reveal">With all my heart, always.</p>
+      </div>
+      <div class="hero-side-note">A NEW CHAPTER · OUR STORY CONTINUES</div>
+      <div class="scroll-cue"><span></span> SCROLL TO FEEL THE LOVE</div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker">01 / A NOTE FROM ME</div>
+      <div class="intro-text">
+        <span class="script">For you,</span>
+        <h2>In a world full of moments,<br><em>you are my favorite one.</em></h2>
+        <p>I made this little corner of the internet to hold a few memories, a few words, and a whole lot of love. Whenever you miss me, I hope this page feels like a warm hug.</p>
+      </div>
+      <div class="intro-stamp">YOURS<br><b>♡</b><br>ALWAYS</div>
+    </section>
+
+    <section id="memories" class="memories section-pad">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / THE LITTLE THINGS</div><h2>Our <em>memories.</em></h2></div>
+        <p>Not just photographs.<br>Little pieces of my favorite story.</p>
+      </div>
+      <div class="gallery">
+        <button class="photo-card photo-wide" data-photo="0"><img src="assets/memory-01.webp" alt="A close-up of our hands together"><span class="photo-caption">A little moment, held close. <i>♡</i></span><small>MEMORY NO. 01</small></button>
+        <button class="photo-card photo-tall" data-photo="1"><img src="assets/memory-02.webp" alt="A beautiful day outdoors"><span class="photo-caption">The world feels softer with you.</span><small>MEMORY NO. 02</small></button>
+        <button class="photo-card photo-wide" data-photo="2"><img src="assets/memory-03.webp" alt="A special moment together"><span class="photo-caption">One of my favorite views. <i>♡</i></span><small>MEMORY NO. 03</small></button>
+        <button class="photo-card photo-square" data-photo="3"><img src="assets/memory-04.webp" alt="A portrait to remember"><span class="photo-caption">Beautiful, in every little way.</span><small>MEMORY NO. 04</small></button>
+        <button class="photo-card photo-tall" data-photo="4"><img src="assets/memory-05.png" alt="A warm, lovely memory"><span class="photo-caption">A moment I wish I could pause.</span><small>MEMORY NO. 05</small></button>
+        <button class="photo-card photo-square" data-photo="5"><img src="assets/memory-06.webp" alt="A favorite portrait"><span class="photo-caption">My favorite kind of sunshine. <i>♡</i></span><small>MEMORY NO. 06</small></button>
+      </div>
+      <p class="gallery-note">SIX LITTLE WINDOWS INTO A STORY I NEVER WANT TO END</p>
+    </section>
+
+    <section class="countdown-section">
+      <div class="countdown-inner">
+        <div class="section-kicker">03 / A NEW CHAPTER AWAITS</div>
+        <h2>Counting down to<br><em>another year with you.</em></h2>
+        <div class="countdown" aria-label="Countdown to New Year">
+          <div><strong id="days">00</strong><span>days</span></div><i>:</i>
+          <div><strong id="hours">00</strong><span>hours</span></div><i>:</i>
+          <div><strong id="minutes">00</strong><span>minutes</span></div><i>:</i>
+          <div><strong id="seconds">00</strong><span>seconds</span></div>
+        </div>
+        <p id="countdown-caption">Until the calendar turns, my wish stays the same: more moments with you.</p>
+        <div id="celebration" class="celebration hidden">Happy New Year, my forever favorite! <span>✦ ♥ ✦</span></div>
+      </div>
+    </section>
+
+    <section id="notes" class="notes-section section-pad">
+      <div class="section-kicker">04 / LITTLE REMINDERS</div>
+      <h2>Things I want you<br><em>to always remember.</em></h2>
+      <div class="notes-grid">
+        <article class="note-card"><span>01</span><p>You are my favorite notification, my favorite hello, and the goodbye I never want to say.</p><b>♡</b></article>
+        <article class="note-card note-offset"><span>02</span><p>If I had to choose again, in every lifetime, I would still find my way to you.</p><b>✦</b></article>
+        <article class="note-card"><span>03</span><p>You make ordinary days feel like something worth remembering.</p><b>♡</b></article>
+        <article class="note-card note-offset"><span>04</span><p>I don't need a perfect year. I just want you in every chapter.</p><b>✦</b></article>
+      </div>
+    </section>
+
+    <section id="letter" class="letter-section">
+      <div class="letter-wrap">
+        <div class="section-kicker">05 / SOMETHING FROM MY HEART</div>
+        <h2>A letter, <em>just for you.</em></h2>
+        <p class="letter-hint">A little envelope is waiting. Tap to open it.</p>
+        <button id="envelope" class="envelope" aria-label="Open the love letter">
+          <span class="envelope-back"></span><span class="letter-paper"><span class="paper-script">To my dearest,</span><span class="paper-heart">♡</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal">♡</span>
+        </button>
+        <p class="tap-label">TAP TO OPEN</p>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-glow"></div>
+      <div class="section-kicker">06 / ONE LAST THING</div>
+      <div class="final-heart">♡</div>
+      <h2>My favorite place<br>will always be <em>beside you.</em></h2>
+      <p>Maybe I don't know what the future holds, but I know one thing... I want you in every version of it.</p>
+      <button id="surprise-btn" class="gold-button">One last surprise <span>✧</span></button>
+      <div id="surprise-message" class="surprise-message hidden">Here's to all the sunsets we haven't watched, all the places we haven't seen, and all the beautiful little moments still waiting for us. <b>Forever yours. ❤️</b></div>
+    </section>
+
+    <footer><span>MADE WITH LOVE</span><b>our little forever ♡</b><span>31 · 12 · ALWAYS</span></footer>
+  </main>
+
+  <div id="photo-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="modal-close" aria-label="Close photo">×</button><button class="modal-prev" aria-label="Previous photo">‹</button>
+    <img id="modal-image" src="" alt="Memory"><button class="modal-next" aria-label="Next photo">›</button><p id="modal-count"></p>
+  </div>
+  <div id="letter-modal" class="modal letter-modal hidden" role="dialog" aria-modal="true" aria-label="Love letter">
+    <button class="modal-close" aria-label="Close letter">×</button>
+    <article class="letter-content">
+      <span class="script">My dearest love,</span>
+      <p>As another year comes to an end, I just want you to know how special you are to me. Every little moment, every smile, every memory we have created means more than words can explain.</p>
+      <p>I may not be perfect, and I may not always find the right words, but one thing I know for sure is that I want to keep choosing you, caring for you, and creating beautiful memories with you.</p>
+      <p>I hope the coming year brings peace to your heart, happiness to your days, and brings us closer to all the dreams we share. Whatever the future looks like, I hope we get to discover it together, one little moment at a time.</p>
+      <p>Thank you for being you. You are one of the most beautiful parts of my story.</p>
+      <span class="script signoff">Forever yours, <b>♡</b></span>
+    </article>
+  </div>
+
+  <div id="new-year-surprise" class="new-year-surprise hidden" role="dialog" aria-modal="true" aria-labelledby="new-year-title">
+    <div class="fireworks" aria-hidden="true"></div>
+    <button id="new-year-close" class="new-year-close" aria-label="Close New Year surprise">×</button>
+    <div class="new-year-card">
+      <p class="new-year-kicker">A BRAND NEW CHAPTER · 01 / 01 / 2027</p>
+      <div class="new-year-sparkle" aria-hidden="true">✦　♡　✦</div>
+      <h2 id="new-year-title">Happy New Year,<br><em>my forever love.</em></h2>
+      <p class="new-year-note">The countdown is over, but my favorite story is still just beginning. May this year bring us closer, fill our days with little adventures, and give us a thousand more reasons to smile together.</p>
+      <p class="new-year-signoff">Every new year, I choose you. <span>❤️</span></p>
+      <div class="new-year-photos" aria-label="Our six memories">
+        <img src="assets/memory-01.webp" alt="Our memory 1">
+        <img src="assets/memory-02.webp" alt="Our memory 2">
+        <img src="assets/memory-03.webp" alt="Our memory 3">
+        <img src="assets/memory-04.webp" alt="Our memory 4">
+        <img src="assets/memory-05.png" alt="Our memory 5">
+        <img src="assets/memory-06.webp" alt="Our memory 6">
+      </div>
+      <button id="new-year-memories" class="gold-button">Open our full story <span>♡</span></button>
+    </div>
+  </div>
+
+  <audio id="our-song" src="assets/our-song.mp3" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
